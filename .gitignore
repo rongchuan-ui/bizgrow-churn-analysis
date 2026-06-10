@@ -1,0 +1,14 @@
+# Internal / non-public files
+_archive/
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Large data files (re-download from original source)
+data/usage_logs_q1q2.csv
+data/usage_logs_q3q4.csv
